@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Screen } from "@/components/ui/screen";
 import { colors, spacing, typography } from "@/constants/theme";
-import { StyleSheet, Text, View } from "react-native";
+import { Image, StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
 	return (
@@ -9,18 +9,23 @@ export default function Index() {
 			padded={false}
 			footer={
 				<View style={styles.footer}>
-					<Button text="Click me" />
+					<Button text="Start a quiz" />
 				</View>
 			}
 		>
 			<View style={styles.container}>
+				<Image
+					source={require("@/assets/images/pop-quiz.png")}
+					style={styles.image}
+					resizeMode="contain"
+				/>
 				<Text
 					style={[
 						typography.title,
 						{ color: colors.foreground, textAlign: "center" },
 					]}
 				>
-					Hello, World!
+					Ready when you're not
 				</Text>
 				<Text
 					style={[
@@ -28,13 +33,8 @@ export default function Index() {
 						{ color: colors.muted_foreground, textAlign: "center" },
 					]}
 				>
-					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-					eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-					minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-					aliquip ex ea commodo consequat. Duis aute irure dolor in
-					reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-					pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-					culpa qui officia deserunt mollit anim id est laborum.
+					Random questions, at random times, on things you've learnt. Short
+					enough to answer anywhere.
 				</Text>
 			</View>
 		</Screen>
@@ -48,6 +48,11 @@ const styles = StyleSheet.create({
 		justifyContent: "center",
 		gap: spacing.md,
 		paddingHorizontal: spacing.gutter,
+	},
+	image: {
+		width: 140,
+		height: 140,
+		borderRadius: spacing.md,
 	},
 	footer: {
 		gap: spacing.sm,
