@@ -1,3 +1,5 @@
+import { TextStyle } from "react-native";
+
 export const spacing = {
 	xs: 4,
 	sm: 8,
@@ -40,3 +42,36 @@ export const colors = {
 	input: "#ffffff26",
 	ring: "#737373",
 } as const;
+
+export const pressed = { transform: [{ scale: 0.97 }], opacity: 0.9 } as const;
+
+export const typography = {
+	display: {
+		fontWeight: "800",
+		fontSize: 32,
+		lineHeight: 38,
+		letterSpacing: -0.64,
+	},
+	headline: {
+		fontWeight: "700",
+		fontSize: 30,
+		lineHeight: 36,
+		letterSpacing: -0.6,
+	},
+	title: { fontWeight: "700", fontSize: 22, lineHeight: 28 },
+	heading: { fontWeight: "700", fontSize: 20, lineHeight: 26 },
+	subheading: { fontWeight: "600", fontSize: 18, lineHeight: 26 },
+	body: { fontWeight: "600", fontSize: 17, lineHeight: 24 },
+	bodyStrong: { fontWeight: "600", fontSize: 17, lineHeight: 24 },
+	label: { fontWeight: "500", fontSize: 15, lineHeight: 20 },
+	meta: { fontWeight: "600", fontSize: 14, lineHeight: 19 },
+	caption: { fontWeight: "600", fontSize: 13, lineHeight: 18 },
+	overline: {
+		fontWeight: "700",
+		fontSize: 13,
+		lineHeight: 18,
+		letterSpacing: 0.78,
+		textTransform: "uppercase",
+	},
+	button: { fontWeight: "700", fontSize: 16, lineHeight: 22 },
+} as const satisfies Record<string, TextStyle>;
