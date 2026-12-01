@@ -39,5 +39,4 @@ export const colors = {
 	border: "#ffffff1a",
 	input: "#ffffff26",
 	ring: "#737373",
-	sidebar: "#171717",
-};
+} as const;

@@ -32,8 +32,6 @@ export const Screen = ({
 	padded = true,
 	edges = ["top", "left", "right", "bottom"],
 	keyboardAware = false,
-	backgroundColor,
-	statusBarStyle,
 	footer,
 	style,
 	contentContainerStyle,
